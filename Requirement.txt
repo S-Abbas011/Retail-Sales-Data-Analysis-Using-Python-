@@ -1,0 +1,76 @@
+1. Project objectives
+
+1. Load and explore a dataset.
+2. Identify and handle missing values.
+3. Remove duplicate records.
+4. Clean column names and text values.
+5. Perform filtering and sorting.
+6. Group data and calculate KPIs.
+7. Merge multiple DataFrames.
+8. Create Pivot Tables.
+9. Analyse dates and monthly sales.
+10. Create visualizations.
+11. Prepare business insights.
+
+2. Create your project dataset
+
+3. Project tasks
+
+Complete these tasks in order. Don't jump directly to visualizations.
+Phase 1 – Data Exploration
+- Display the first 5 records.
+- Display the last 5 records.
+- Find the number of rows and columns.
+- Check data types.
+- Find missing values.
+- Check duplicate records.
+- Generate descriptive statistics.
+
+Phase 2 – Data Cleaning
+
+- Convert Order_Date into datetime format.
+- Check for duplicate Order_ID values.
+- Standardize City and Category names using string functions.
+- Check whether Sales, Profit and Quantity contain invalid values.
+- Create a clean copy of the dataset.
+
+Phase 3 – Data Analysis
+
+Answer these business questions:
+1. What is the total sales?
+2. What is the total profit?
+3. What is the total quantity sold?
+4. Which city generated the highest sales?
+5. Which category generated the highest profit?
+6. What is the average sales value?
+7. Which customer made the highest total purchase?
+8. Which month generated the highest sales?
+9. What are the top 5 orders by sales?
+10. What is the profit contribution by category?
+
+Phase 4 – Advanced Pandas
+
+- Group sales by City.
+- Group profit by Category.
+- Group sales by City and Category.
+- Create a Pivot Table showing sales by City and Category.
+- Create a Crosstab showing orders by City and Category.
+- Extract month and year from Order_Date.
+- Create a new column called Profit_Margin.
+
+Phase 5 – Data Visualization
+Create these five charts:
+
+1. Line Chart
+Monthly sales trend.
+
+2. Bar Chart
+Sales by city.
+
+3. Pie Chart
+Sales contribution by category.
+
+4. Scatter Plot
+Sales vs profit.
+
+5. Histogram: Distribution of sales.
