@@ -15,8 +15,8 @@ This project focuses on analysing retail sales data using Python libraries to id
 ## Tools & Technologies
 - Python
 - Pandas
-- NumPy
 - Matplotlib
+- Visual Studio 
 - Jupyter Notebook
 
 ## Project Workflow
